@@ -4,7 +4,7 @@
   },
   "dependencies": {
     "jsonresume-theme-relaxed": "github:AndrewGrossman/jsonresume-theme-relaxed",
-    "resume-cli": "^3.10.1"
+    "resume-cli": "^3.11.0"
   },
   "overrides": {
     "braces": "~3.0.3",
